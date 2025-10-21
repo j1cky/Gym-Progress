@@ -1,0 +1,63 @@
+{
+    "Chest": {
+        "Week 1": [
+            {"Exercise": "BB Bench Press",     "Weight": [80, 80, 80, 70],     "Reps": [8, 7, 6, 10]},
+            {"Exercise": "BB Incline Press",   "Weight": [55, 55, 55],         "Reps": [10, 10, 11]},
+            {"Exercise": "Cable Fly",          "Weight": [25, 25, 25],         "Reps": [12, 12, 12]},
+            {"Exercise": "DB Incline Press",   "Weight": [65, 65, 65],         "Reps": [7.5, 6.5, 5]},
+            {"Exercise": "Machine Chest Press","Weight": [80, 80, 80],         "Reps": [9.5, 9.5, 8]}
+        ],
+        "Week 2": [
+            {"Exercise": "BB Bench Press",     "Weight": [80, 80, 80, 80, 70], "Reps": [10, 9, 8.5, 8.5, 11]},
+            {"Exercise": "BB Incline Press",   "Weight": [60, 50, 50, 50],     "Reps": [6.5, 7.5, 8.5, 9.5]},
+            {"Exercise": "Cable Fly",          "Weight": [27.5, 27.5, 27.5],   "Reps": [12, 12, 12]},
+            {"Exercise": "DB Incline Press",   "Weight": [65, 60, 60],         "Reps": [7, 12, 12]},
+            {"Exercise": "Machine Chest Press","Weight": [80, 80, 80],         "Reps": [10, 10, 10]}
+        ],
+        "Week 3": [
+            {"Exercise": "BB Bench Press",     "Weight": [85, 85, 85, 85, 75], "Reps": [6, 6, 6, 5.2, 9.5]},
+            {"Exercise": "BB Incline Press",   "Weight": [55, 55, 55],         "Reps": [12.5, 13.5, 11.5]},
+            {"Exercise": "Cable Fly",          "Weight": [30, 30, 30],         "Reps": [11, 10, 10]},
+            {"Exercise": "DB Incline Press",   "Weight": [65, 65, 65, 55],     "Reps": [8, 8, 8, 10]},
+            {"Exercise": "Machine Chest Press","Weight": [90, 90, 90],         "Reps": [9.5, 9.5, 9]}
+        ],
+        "Week 4": [
+            {"Exercise": "BB Bench Press",     "Weight": [85, 85, 85, 85, 75], "Reps": [9.5, 9, 8, 7.5, 11]},
+            {"Exercise": "BB Incline Press",   "Weight": [57.5, 57.5, 57.5],   "Reps": [12, 12, 12]},
+            {"Exercise": "Cable Fly",          "Weight": [30, 30, 30],         "Reps": [12, 12, 12]},
+            {"Exercise": "DB Incline Press",   "Weight": [65, 65, 65],         "Reps": [9.5, 9.5, 9.5]},
+            {"Exercise": "Machine Chest Press","Weight": [90, 90, 90],         "Reps": [9.5, 9.5, 7]}
+        ]
+    },
+
+    "Back": {
+        "Week 1": [
+            {"Exercise": "Lat Pulldown (wide)", "Weight": [65, 65, 65, 65],    "Reps": [10, 10, 10, 10]},
+            {"Exercise": "Cable Row (close)",   "Weight": [70, 70, 70],        "Reps": [9, 9, 10]},            
+            {"Exercise": "Chest supported Row", "Weight": [100, 120, 140],     "Reps": [12, 12, 11]},            
+            {"Exercise": "EZ BB Row",           "Weight": [75, 75, 75, 65],    "Reps": [9, 9, 9, 12]},            
+            {"Exercise": "Lat Pulldown (close)","Weight": [70, 70, 65, 60],    "Reps": [8, 8, 9, 13]}
+        ],
+        "Week 2": [
+            {"Exercise": "Lat Pulldown (wide)", "Weight": [70, 70, 70, 70],    "Reps": [9, 8, 9, 7.5]},
+            {"Exercise": "Cable Row (close)",   "Weight": [70, 70, 70],        "Reps": [9, 9, 9]},            
+            {"Exercise": "Chest supported Row", "Weight": [140, 140, 140],     "Reps": [10, 10, 10]},            
+            {"Exercise": "EZ BB Row",           "Weight": [75, 75, 75, 75],    "Reps": [10, 10, 10, 10]},            
+            {"Exercise": "Lat Pulldown (close)","Weight": [65, 65, 65, 55],    "Reps": [8, 10, 10, 12]}
+        ],
+        "Week 3": [
+            {"Exercise": "Lat Pulldown (wide)", "Weight": [70, 70, 70, 70, 60],"Reps": [10, 10, 10, 10, 12]},
+            {"Exercise": "Cable Row (wide)",    "Weight": [55, 55, 55],        "Reps": [14, 13, 14]},            
+            {"Exercise": "Chest supported Row", "Weight": [150, 150, 150],     "Reps": [10, 10, 10]},            
+            {"Exercise": "EZ BB Row",           "Weight": [80, 80, 80],        "Reps": [10, 10, 10]},            
+            {"Exercise": "Lat Pulldown (close)","Weight": [65, 65, 65, 55],    "Reps": [9, 9, 9, 14]}
+        ],
+        "Week 4": [
+            {"Exercise": "Lat Pulldown (wide)", "Weight": [70, 65, 70, 60],    "Reps": [9, 12, 8, 15]},
+            {"Exercise": "Cable Row (wide)",    "Weight": [60, 65, 65],        "Reps": [13, 13, 12]},            
+            {"Exercise": "Chest supported Row", "Weight": [150, 160, 160],     "Reps": [12, 10, 11]},            
+            {"Exercise": "EZ BB Row",           "Weight": [80, 80, 80],        "Reps": [10, 10, 10]},            
+            {"Exercise": "Lat Pulldown (close)","Weight": [65, 65, 65, 65],    "Reps": [12, 11.5, 11.5, 11.5]}
+        ]
+    }
+}
